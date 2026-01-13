@@ -1,0 +1,5 @@
+# config.yaml
+
+control:
+  catalog: hls_pharmacorpa
+  schema: control_tower
